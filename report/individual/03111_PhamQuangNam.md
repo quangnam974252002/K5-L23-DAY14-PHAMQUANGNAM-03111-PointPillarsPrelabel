@@ -1,9 +1,9 @@
-# Báo cáo Day 14 — <Họ và tên> — <MSSV>
+# Báo cáo Day 14 — <PhamQuangNam> — <03111>
 
 > Sao chép file này thành `report/individual/<MSSV>_<HoTen>.md` (không dấu), ví dụ `2A20260000_NguyenVanAn.md`.
 
-- Mã học viên dùng với `--student`: `<ID>`
-- `seed_tag` trong `frames_A.txt`: `<...>`
+- Mã học viên dùng với `--student`: `03111`
+- `seed_tag` trong `frames_A.txt`: `AC-_MUFc`
 
 ## 1. Dự đoán trước sweep (bước 5b)
 
